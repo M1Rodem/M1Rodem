@@ -8,9 +8,8 @@
 
 **Имя:** Кирилл  
 **Локация:** Россия, Тула
-**Email:** AWPECH@yandex.ru
 
-[![Telegram](https://img.shields.io/badge/Telegram-%40M1Rodem-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/M1Rodem)
+[![Email](https://img.shields.io/badge/Email-AWPECH%40yandex.ru-EA4335?style=flat-square&logo=minutemailer&logoColor=white)](mailto:AWPECH@yandex.ru) [![Telegram](https://img.shields.io/badge/Telegram-%40M1Rodem-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/M1Rodem)
 
 ###
 
@@ -66,12 +65,6 @@
 <p align="center">
   <img src="https://github-readme-stats-fast.vercel.app/api?username=M1Rodem&theme=bear&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&locale=ru" height="165" alt="stats" />
   <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=M1Rodem&theme=bear&hide_border=true&layout=compact&locale=ru" height="165" alt="top langs" />
-</p>
-
-###
-
-<p align="center">
-  <img src="https://github-profile-trophy-tawny.vercel.app/?username=M1Rodem&theme=radical&no-frame=true&no-bg=true&margin-w=4" alt="trophies" />
 </p>
 
 ###
