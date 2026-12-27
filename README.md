@@ -8,8 +8,9 @@
 
 **Имя:** Кирилл  
 **Локация:** Россия, Тула
+**Email:** AWPECH@yandex.ru
 
-[![Email](https://img.shields.io/badge/Email-AWPECH%40yandex.ru-EA4335?style=flat-square&logo=minutemailer&logoColor=white)](mailto:AWPECH@yandex.ru) [![Telegram](https://img.shields.io/badge/Telegram-%40M1Rodem-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/M1Rodem)
+[![Telegram](https://img.shields.io/badge/Telegram-%40M1Rodem-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/M1Rodem)
 
 ###
 
